@@ -1,0 +1,36 @@
+Sammati demo: a synthetic shop, 40 invented customers, a fixed date of 2026-12-07. Nothing here is real data.
+
+== 1. Find personal data nobody declared
+  SHADOW email   shadow/app-debug.log :: lines 1..  1x  e.g. a***@example.com
+  SHADOW phone   shadow/app-debug.log :: lines 1..  1x  e.g. XXXXXX7320
+  SHADOW aadhaar shadow/app-debug.log :: lines 2..  1x  e.g. XXXX XXXX 0106
+  SHADOW upi     shadow/app-debug.log :: lines 3..  1x  e.g. a***@okaxis
+  SHADOW phone   shadow/old_customers.csv :: contact  6x  e.g. XXXXXX4078, XXXXXX4048
+  SHADOW pan     shadow/app-debug.log :: lines 2..  1x  e.g. TRV****T
+  SHADOW pan     shadow/old_customers.csv :: tax_id  6x  e.g. AMN****H, VNV****C
+  7 undeclared finding(s); 5 declared
+
+== 2. A customer withdraws marketing consent
+  status awaiting-processors
+    shop_db.users              erase     done      verified: nothing left
+    shop_db.users              retain    retain    rows newer than that are held for account (up to 1095 days)
+    shop_db.marketing_prefs    delete    done      verified: nothing left
+    mail_export.audience       delete    done      verified: nothing left
+    mailer_saas.audience       processor awaiting  asked processor; ack=ack_1
+  after the processor confirmed: completed
+  signed certificate verifies: True; it names no identifiers: True
+  gate now says: consent is withdrawn
+
+== 3. Another customer asks to be erased
+  status awaiting-processors
+    kept: shop_db.orders email,name,amount - rows newer than that are held for tax_records (up to 2920 days)
+  after the processor confirmed: holding; the person is unlinked from the ledger: False
+
+== 4. Tampering is detectable
+  edited a withdrawal into a grant on a copy: verify says ok=False, first bad row 50
+  the real ledger: ok=True
+
+== 5. Posture
+  people 40, chains ok True, tombstones 4, overall ok True
+
+Not legal advice. Retention periods, purposes and the processor here are illustrative.

@@ -1,0 +1,25 @@
+All data is synthetic. Rules were adjusted after looking at `dev` errors; `holdout` has different wording and formats but is not a blind test.
+discovery dev      all_hits               precision 1.0 [0.995, 1.0]  recall 1.0 [0.995, 1.0]   (tp 750, fp 0, fn 0)
+discovery dev      high_confidence_only   precision 1.0 [0.993, 1.0]  recall 0.78 [0.749, 0.808]   (tp 585, fp 0, fn 165)
+    aadhaar  precision 1.0  recall 1.0
+    pan      precision 1.0  recall 1.0
+    upi      precision 1.0  recall 1.0
+    phone    precision 1.0  recall 1.0
+    email    precision 1.0  recall 1.0
+discovery holdout  all_hits               precision 0.987 [0.976, 0.993]  recall 0.992 [0.983, 0.996]   (tp 744, fp 10, fn 6)
+discovery holdout  high_confidence_only   precision 1.0 [0.993, 1.0]  recall 0.739 [0.706, 0.769]   (tp 554, fp 0, fn 196)
+    aadhaar  precision 0.938  recall 1.0
+    pan      precision 1.0  recall 1.0
+    upi      precision 1.0  recall 1.0
+    phone    precision 1.0  recall 0.96
+    email    precision 1.0  recall 1.0
+erasure: 40 random scenarios, 0 failure(s); checks passed: {'person_data_gone_except_retained': 40, 'others_untouched': 40, 'legal_retention_kept': 40, 'certificate_verifies': 40, 'receipts_chain_ok': 40, 'no_identifier_in_certificate': 40}
+tamper evidence (detected without / with an external anchor):
+    edit_a_field         True   / True
+    edit_evidence        True   / True
+    delete_middle_row    True   / True
+    delete_last_row      False  / True
+    delete_first_row     True   / True
+    swap_two_rows        True   / True
+    rewrite_whole_chain  False  / True
+concurrency: 8 threads, 600 operations, errors 0, ledger ok True, access log ok True

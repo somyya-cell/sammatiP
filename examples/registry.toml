@@ -1,0 +1,50 @@
+[[purpose]]
+id = "account"
+version = 1
+title = "Run your account"
+description = "We keep your name, email and phone so you can sign in, and so we can reach you about your account."
+basis = "legitimate_use"
+basis_ref = "s7(a): data you gave us voluntarily for this purpose"
+data_fields = ["email", "name", "phone"]
+retention_days = 1095
+
+[[purpose]]
+id = "order_fulfilment"
+version = 1
+title = "Deliver your orders"
+description = "We use your name, address, phone and email to pack, ship and deliver the orders you place, and to handle returns."
+basis = "legitimate_use"
+basis_ref = "s7(a): data you gave us voluntarily for this purpose"
+data_fields = ["name", "shipping_address", "phone", "email"]
+retention_days = 365
+
+[[purpose]]
+id = "tax_records"
+version = 1
+title = "Keep invoices for tax"
+description = "We keep invoice details (name, email, amount) for the period the law requires us to keep accounts."
+basis = "legal_obligation"
+basis_ref = "ILLUSTRATIVE: accounting and tax record-keeping law; confirm the provision and the period with your advisers"
+data_fields = ["name", "email", "amount"]
+retention_days = 2920
+
+[[purpose]]
+id = "marketing_email"
+version = 1
+title = "Offers by email"
+description = "We email you offers on products similar to ones you bought, until you stop them. You can stop at any time from any email."
+basis = "consent"
+data_fields = ["email", "name", "segment"]
+notice_id = "mk-v1"
+languages = ["en", "hi"]
+
+[[purpose]]
+id = "product_analytics"
+version = 1
+title = "Improve the app"
+description = "We record which screens you open, tied to a device id, to find and fix confusing screens. We do not use this for advertising."
+basis = "consent"
+data_fields = ["user_id", "device_id", "page"]
+flags = ["tracking"]
+notice_id = "an-v1"
+retention_days = 395

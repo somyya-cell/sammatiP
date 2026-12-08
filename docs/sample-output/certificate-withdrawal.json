@@ -1,0 +1,69 @@
+{
+  "algorithm": "HMAC-SHA-256",
+  "certificate": {
+    "created_at": "2026-12-07T09:00:00Z",
+    "finished_at": "2026-12-07T10:30:00Z",
+    "job_id": "job_c02de83e7897446a",
+    "not_erased": [],
+    "pid": "p_cd589a594b15b283e94f6f05304765ea",
+    "receipts": [
+      {
+        "action": "erase",
+        "hash": "60987edbcd26ce510a3b26f05a04030756939a0e1c070d1d13cf4ce1460d7a00",
+        "note": "verified: nothing left",
+        "rows_affected": 0,
+        "seq": 1,
+        "store": "shop_db",
+        "target": "users",
+        "ts": "2026-12-07T09:00:00Z",
+        "verified": 1
+      },
+      {
+        "action": "delete",
+        "hash": "d39a369521e6ae0148f814a923904815bfed2f7ebd0c045643382accdcd1482d",
+        "note": "verified: nothing left",
+        "rows_affected": 1,
+        "seq": 2,
+        "store": "shop_db",
+        "target": "marketing_prefs",
+        "ts": "2026-12-07T09:00:00Z",
+        "verified": 1
+      },
+      {
+        "action": "delete",
+        "hash": "6c0297b177ac04721c96955096884248030751513cf2e2170d8d0863b2c7041f",
+        "note": "verified: nothing left",
+        "rows_affected": 1,
+        "seq": 3,
+        "store": "mail_export",
+        "target": "audience",
+        "ts": "2026-12-07T09:00:00Z",
+        "verified": 1
+      },
+      {
+        "action": "processor",
+        "hash": "d722d61198cb1f49aefc3e897eecaa04cb7e1cc50cf90643e050819c4dc7f25f",
+        "note": "confirmed by processor (ack ack_1); not independently verifiable",
+        "rows_affected": 1,
+        "seq": 4,
+        "store": "mailer_saas",
+        "target": "audience",
+        "ts": "2026-12-07T10:30:00Z",
+        "verified": 1
+      }
+    ],
+    "retained": [
+      {
+        "columns": [
+          "email"
+        ],
+        "reason": "rows newer than that are held for account (up to 1095 days)",
+        "store": "shop_db",
+        "target": "users"
+      }
+    ],
+    "status": "completed",
+    "trigger": "withdrawal"
+  },
+  "signature": "7e9f66ca3ad85e0c987a897ba6d2e930976aed9b48124eb2099cc6ef4c18afa9"
+}

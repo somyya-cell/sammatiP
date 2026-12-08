@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sammati"
+version = "0.1.0"
+description = "Consent ledger, data inventory, shadow-data discovery and erasure propagation for India's DPDP Act. Technical measures, not legal advice."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff", "mypy"]
+
+[project.scripts]
+sammati = "sammati.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "S", "UP"]
+ignore = ["E501", "S101", "S311", "S324", "S110", "UP006", "UP007", "UP035", "UP045", "B904", "S603", "S607", "S608"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101", "S105", "S106", "S108", "S104", "B007", "S311", "S603", "S607", "S608"]
+
+[tool.mypy]
+ignore_missing_imports = true
+files = ["src"]

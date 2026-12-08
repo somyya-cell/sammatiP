@@ -1,0 +1,208 @@
+{
+  "errors": [],
+  "files_scanned": 17,
+  "findings": [
+    {
+      "confidence": "high",
+      "count": 1,
+      "declared": false,
+      "kind": "email",
+      "location": "lines 1..",
+      "note": "first seen on line(s) [1]",
+      "sampled": 4,
+      "samples": [
+        "a***@example.com"
+      ],
+      "shape": "text",
+      "store": "shadow/app-debug.log"
+    },
+    {
+      "confidence": "high",
+      "count": 1,
+      "declared": false,
+      "kind": "phone",
+      "location": "lines 1..",
+      "note": "first seen on line(s) [1]",
+      "sampled": 4,
+      "samples": [
+        "XXXXXX7320"
+      ],
+      "shape": "text",
+      "store": "shadow/app-debug.log"
+    },
+    {
+      "confidence": "high",
+      "count": 1,
+      "declared": false,
+      "kind": "aadhaar",
+      "location": "lines 2..",
+      "note": "first seen on line(s) [2]",
+      "sampled": 4,
+      "samples": [
+        "XXXX XXXX 0106"
+      ],
+      "shape": "text",
+      "store": "shadow/app-debug.log"
+    },
+    {
+      "confidence": "high",
+      "count": 1,
+      "declared": false,
+      "kind": "upi",
+      "location": "lines 3..",
+      "note": "first seen on line(s) [3]",
+      "sampled": 4,
+      "samples": [
+        "a***@okaxis"
+      ],
+      "shape": "text",
+      "store": "shadow/app-debug.log"
+    },
+    {
+      "confidence": "high",
+      "count": 6,
+      "declared": false,
+      "kind": "phone",
+      "location": "contact",
+      "note": "",
+      "sampled": 6,
+      "samples": [
+        "XXXXXX4078",
+        "XXXXXX4048",
+        "XXXXXX5365"
+      ],
+      "shape": "column",
+      "store": "shadow/old_customers.csv"
+    },
+    {
+      "confidence": "high",
+      "count": 25,
+      "declared": false,
+      "kind": "email",
+      "location": "identifiers.email",
+      "note": "",
+      "sampled": 25,
+      "samples": [
+        "m***@example.com",
+        "d***@example.com",
+        "k***@example.com"
+      ],
+      "shape": "column",
+      "store": "state/outbox.jsonl"
+    },
+    {
+      "confidence": "medium",
+      "count": 1,
+      "declared": false,
+      "kind": "pan",
+      "location": "lines 2..",
+      "note": "first seen on line(s) [2]",
+      "sampled": 4,
+      "samples": [
+        "TRV****T"
+      ],
+      "shape": "text",
+      "store": "shadow/app-debug.log"
+    },
+    {
+      "confidence": "medium",
+      "count": 6,
+      "declared": false,
+      "kind": "pan",
+      "location": "tax_id",
+      "note": "",
+      "sampled": 6,
+      "samples": [
+        "AMN****H",
+        "VNV****C",
+        "THM****W"
+      ],
+      "shape": "column",
+      "store": "shadow/old_customers.csv"
+    },
+    {
+      "confidence": "high",
+      "count": 25,
+      "declared": true,
+      "kind": "email",
+      "location": "email",
+      "note": "",
+      "sampled": 25,
+      "samples": [
+        "a***@example.com",
+        "r***@example.com",
+        "l***@example.com"
+      ],
+      "shape": "column",
+      "store": "data/marketing_export.csv"
+    },
+    {
+      "confidence": "high",
+      "count": 25,
+      "declared": true,
+      "kind": "email",
+      "location": "marketing_prefs.email",
+      "note": "",
+      "sampled": 25,
+      "samples": [
+        "a***@example.com",
+        "r***@example.com",
+        "l***@example.com"
+      ],
+      "shape": "column",
+      "store": "data/shop.db"
+    },
+    {
+      "confidence": "high",
+      "count": 59,
+      "declared": true,
+      "kind": "email",
+      "location": "orders.email",
+      "note": "",
+      "sampled": 59,
+      "samples": [
+        "l***@example.com",
+        "l***@example.com",
+        "l***@example.com"
+      ],
+      "shape": "column",
+      "store": "data/shop.db"
+    },
+    {
+      "confidence": "high",
+      "count": 37,
+      "declared": true,
+      "kind": "email",
+      "location": "users.email",
+      "note": "",
+      "sampled": 37,
+      "samples": [
+        "l***@example.com",
+        "a***@example.com",
+        "r***@example.com"
+      ],
+      "shape": "column",
+      "store": "data/shop.db"
+    },
+    {
+      "confidence": "high",
+      "count": 33,
+      "declared": true,
+      "kind": "phone",
+      "location": "users.phone",
+      "note": "",
+      "sampled": 33,
+      "samples": [
+        "XXXXXX9083",
+        "XXXXXX9482",
+        "XXXXXX9754"
+      ],
+      "shape": "column",
+      "store": "data/shop.db"
+    }
+  ],
+  "root": "<work dir>",
+  "skipped": {
+    "binary or unknown type": 2
+  }
+}

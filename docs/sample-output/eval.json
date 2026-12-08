@@ -1,0 +1,498 @@
+{
+  "concurrency": {
+    "access_log_ok": true,
+    "errors": [],
+    "ledger_ok": true,
+    "ok": true,
+    "operations": 600,
+    "threads": 8
+  },
+  "discovery": {
+    "dev": {
+      "all_hits": {
+        "by_kind": {
+          "aadhaar": {
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "precision_ci95": [
+              0.975,
+              1.0
+            ],
+            "recall": 1.0,
+            "recall_ci95": [
+              0.975,
+              1.0
+            ],
+            "tp": 150
+          },
+          "email": {
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "precision_ci95": [
+              0.975,
+              1.0
+            ],
+            "recall": 1.0,
+            "recall_ci95": [
+              0.975,
+              1.0
+            ],
+            "tp": 150
+          },
+          "pan": {
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "precision_ci95": [
+              0.975,
+              1.0
+            ],
+            "recall": 1.0,
+            "recall_ci95": [
+              0.975,
+              1.0
+            ],
+            "tp": 150
+          },
+          "phone": {
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "precision_ci95": [
+              0.975,
+              1.0
+            ],
+            "recall": 1.0,
+            "recall_ci95": [
+              0.975,
+              1.0
+            ],
+            "tp": 150
+          },
+          "upi": {
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "precision_ci95": [
+              0.975,
+              1.0
+            ],
+            "recall": 1.0,
+            "recall_ci95": [
+              0.975,
+              1.0
+            ],
+            "tp": 150
+          }
+        },
+        "decoys": 300,
+        "example_false_positives": [],
+        "example_misses": [],
+        "high_confidence_only": false,
+        "overall": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "precision_ci95": [
+            0.995,
+            1.0
+          ],
+          "recall": 1.0,
+          "recall_ci95": [
+            0.995,
+            1.0
+          ],
+          "tp": 750
+        },
+        "samples": 750,
+        "split": "dev"
+      },
+      "high_confidence_only": {
+        "by_kind": {
+          "aadhaar": {
+            "fn": 15,
+            "fp": 0,
+            "precision": 1.0,
+            "precision_ci95": [
+              0.972,
+              1.0
+            ],
+            "recall": 0.9,
+            "recall_ci95": [
+              0.842,
+              0.938
+            ],
+            "tp": 135
+          },
+          "email": {
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "precision_ci95": [
+              0.975,
+              1.0
+            ],
+            "recall": 1.0,
+            "recall_ci95": [
+              0.975,
+              1.0
+            ],
+            "tp": 150
+          },
+          "pan": {
+            "fn": 150,
+            "fp": 0,
+            "precision": null,
+            "precision_ci95": [
+              0.0,
+              1.0
+            ],
+            "recall": 0.0,
+            "recall_ci95": [
+              0.0,
+              0.025
+            ],
+            "tp": 0
+          },
+          "phone": {
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "precision_ci95": [
+              0.975,
+              1.0
+            ],
+            "recall": 1.0,
+            "recall_ci95": [
+              0.975,
+              1.0
+            ],
+            "tp": 150
+          },
+          "upi": {
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "precision_ci95": [
+              0.975,
+              1.0
+            ],
+            "recall": 1.0,
+            "recall_ci95": [
+              0.975,
+              1.0
+            ],
+            "tp": 150
+          }
+        },
+        "decoys": 300,
+        "example_false_positives": [],
+        "example_misses": [
+          "pan: 'pan_no=LWYHC1571N'",
+          "pan: 'PAN JDMAI9833J'",
+          "pan: 'invoice holder BYUFK6956B'",
+          "pan: 'pan_no=HNUAM0743C'",
+          "pan: 'invoice holder ZTPPM7190I'",
+          "pan: 'PAN LTRHI2331W'",
+          "pan: 'pan_no=ITOFD1776H'",
+          "pan: 'invoice holder UCITZ2508T'"
+        ],
+        "high_confidence_only": true,
+        "overall": {
+          "fn": 165,
+          "fp": 0,
+          "precision": 1.0,
+          "precision_ci95": [
+            0.993,
+            1.0
+          ],
+          "recall": 0.78,
+          "recall_ci95": [
+            0.749,
+            0.808
+          ],
+          "tp": 585
+        },
+        "samples": 750,
+        "split": "dev"
+      }
+    },
+    "holdout": {
+      "all_hits": {
+        "by_kind": {
+          "aadhaar": {
+            "fn": 0,
+            "fp": 10,
+            "precision": 0.938,
+            "precision_ci95": [
+              0.889,
+              0.966
+            ],
+            "recall": 1.0,
+            "recall_ci95": [
+              0.975,
+              1.0
+            ],
+            "tp": 150
+          },
+          "email": {
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "precision_ci95": [
+              0.975,
+              1.0
+            ],
+            "recall": 1.0,
+            "recall_ci95": [
+              0.975,
+              1.0
+            ],
+            "tp": 150
+          },
+          "pan": {
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "precision_ci95": [
+              0.975,
+              1.0
+            ],
+            "recall": 1.0,
+            "recall_ci95": [
+              0.975,
+              1.0
+            ],
+            "tp": 150
+          },
+          "phone": {
+            "fn": 6,
+            "fp": 0,
+            "precision": 1.0,
+            "precision_ci95": [
+              0.974,
+              1.0
+            ],
+            "recall": 0.96,
+            "recall_ci95": [
+              0.915,
+              0.982
+            ],
+            "tp": 144
+          },
+          "upi": {
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "precision_ci95": [
+              0.975,
+              1.0
+            ],
+            "recall": 1.0,
+            "recall_ci95": [
+              0.975,
+              1.0
+            ],
+            "tp": 150
+          }
+        },
+        "decoys": 300,
+        "example_false_positives": [
+          "aadhaar: 'batch 358688166891 done'",
+          "aadhaar: 'id 315195942762 released'",
+          "aadhaar: 'batch 622423924758 done'",
+          "aadhaar: 'batch 745684700635 done'",
+          "aadhaar: 'id 555265061184 released'",
+          "aadhaar: 'batch 708660152786 done'",
+          "aadhaar: 'batch 652472711189 done'",
+          "aadhaar: 'id 354386472576 released'"
+        ],
+        "example_misses": [
+          "phone: 'reach me on 63696 15364'",
+          "phone: 'reach me on 93740 27238'",
+          "phone: 'reach me on 94434 31309'",
+          "phone: 'reach me on 65968 32746'",
+          "phone: 'reach me on 92928 46411'",
+          "phone: 'reach me on 92835 32138'"
+        ],
+        "high_confidence_only": false,
+        "overall": {
+          "fn": 6,
+          "fp": 10,
+          "precision": 0.987,
+          "precision_ci95": [
+            0.976,
+            0.993
+          ],
+          "recall": 0.992,
+          "recall_ci95": [
+            0.983,
+            0.996
+          ],
+          "tp": 744
+        },
+        "samples": 750,
+        "split": "holdout"
+      },
+      "high_confidence_only": {
+        "by_kind": {
+          "aadhaar": {
+            "fn": 40,
+            "fp": 0,
+            "precision": 1.0,
+            "precision_ci95": [
+              0.966,
+              1.0
+            ],
+            "recall": 0.733,
+            "recall_ci95": [
+              0.657,
+              0.798
+            ],
+            "tp": 110
+          },
+          "email": {
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "precision_ci95": [
+              0.975,
+              1.0
+            ],
+            "recall": 1.0,
+            "recall_ci95": [
+              0.975,
+              1.0
+            ],
+            "tp": 150
+          },
+          "pan": {
+            "fn": 150,
+            "fp": 0,
+            "precision": null,
+            "precision_ci95": [
+              0.0,
+              1.0
+            ],
+            "recall": 0.0,
+            "recall_ci95": [
+              0.0,
+              0.025
+            ],
+            "tp": 0
+          },
+          "phone": {
+            "fn": 6,
+            "fp": 0,
+            "precision": 1.0,
+            "precision_ci95": [
+              0.974,
+              1.0
+            ],
+            "recall": 0.96,
+            "recall_ci95": [
+              0.915,
+              0.982
+            ],
+            "tp": 144
+          },
+          "upi": {
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "precision_ci95": [
+              0.975,
+              1.0
+            ],
+            "recall": 1.0,
+            "recall_ci95": [
+              0.975,
+              1.0
+            ],
+            "tp": 150
+          }
+        },
+        "decoys": 300,
+        "example_false_positives": [],
+        "example_misses": [
+          "pan: 'Permanent Account Number CHCHK7135S'",
+          "pan: 'gst-kyc pan:ELGAO5670P'",
+          "pan: 'gst-kyc pan:OBVHZ7912J'",
+          "pan: 'Permanent Account Number SABPU6407T'",
+          "pan: 'XPLFS2485P filed'",
+          "pan: 'DBHAE9676Y filed'",
+          "pan: 'Permanent Account Number KSZTO0055L'",
+          "pan: 'ZDLTY3592Y filed'"
+        ],
+        "high_confidence_only": true,
+        "overall": {
+          "fn": 196,
+          "fp": 0,
+          "precision": 1.0,
+          "precision_ci95": [
+            0.993,
+            1.0
+          ],
+          "recall": 0.739,
+          "recall_ci95": [
+            0.706,
+            0.769
+          ],
+          "tp": 554
+        },
+        "samples": 750,
+        "split": "holdout"
+      }
+    }
+  },
+  "erasure": {
+    "checks": {
+      "certificate_verifies": 40,
+      "legal_retention_kept": 40,
+      "no_identifier_in_certificate": 40,
+      "others_untouched": 40,
+      "person_data_gone_except_retained": 40,
+      "receipts_chain_ok": 40
+    },
+    "failures": [],
+    "ok": true,
+    "scenarios": 40
+  },
+  "note": "All data is synthetic. Rules were adjusted after looking at `dev` errors; `holdout` has different wording and formats but is not a blind test.",
+  "tamper": {
+    "cases": {
+      "delete_first_row": {
+        "detected_with_anchor": true,
+        "detected_without_anchor": true
+      },
+      "delete_last_row": {
+        "detected_with_anchor": true,
+        "detected_without_anchor": false
+      },
+      "delete_middle_row": {
+        "detected_with_anchor": true,
+        "detected_without_anchor": true
+      },
+      "edit_a_field": {
+        "detected_with_anchor": true,
+        "detected_without_anchor": true
+      },
+      "edit_evidence": {
+        "detected_with_anchor": true,
+        "detected_without_anchor": true
+      },
+      "rewrite_whole_chain": {
+        "detected_with_anchor": true,
+        "detected_without_anchor": false
+      },
+      "swap_two_rows": {
+        "detected_with_anchor": true,
+        "detected_without_anchor": true
+      }
+    },
+    "ledger_rows": 19,
+    "note": "Without an anchor kept outside the database, deleting the newest rows or rewriting the whole chain cannot be detected; with one, both are."
+  }
+}

@@ -1,0 +1,10 @@
+build synthetic shop, 2000 users (consents included)    1.537 s
+gate.check, one person, 2000 calls (each is logged)     0.499 s  (4,004/s)
+ledger.verify (consent chain)                           0.012 s
+gate.verify (access-log chain)                          0.010 s
+sweeper dry run (find who is past retention)            3.168 s
+sweeper: create jobs and run due (after 3 days)        39.287 s
+erase_person x100 (full plan, run, receipts)            3.626 s  (28/s)
+erasure receipts verify                                 0.033 s
+discover: 11.8 MB log, 200k lines                       1.956 s
+discover: sqlite, 20k rows x 3 columns (first 5000 sampled)    0.058 s

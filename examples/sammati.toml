@@ -1,0 +1,18 @@
+# Sammati work directory configuration.
+[paths]
+registry  = "registry.toml"
+inventory = "inventory.toml"
+state     = "state/sammati.db"
+keys      = "keys"
+outbox    = "state/outbox.jsonl"
+
+[identity]
+# The identifier that names a person in the consent ledger. Other identifiers are linked to it as aliases.
+primary = "email"
+
+[api]
+bind = "127.0.0.1"
+port = 8480
+
+# [policy]    # override any default in sammati.legal.Policy, for example:
+# rights_sla_days = 15

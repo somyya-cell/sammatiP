@@ -1,0 +1,115 @@
+[[store]]
+id = "shop_db"
+kind = "sqlite"
+location = "data/shop.db"
+owner = "platform team"
+description = "Primary transactional database"
+
+  [[store.target]]
+  name = "users"
+  match = { email = "email", user_id = "id" }
+  time_column = "last_active_at"
+    [[store.target.field]]
+    column = "email"
+    purposes = ["account", "marketing_email"]
+    category = "contact"
+    [[store.target.field]]
+    column = "name"
+    purposes = ["account"]
+    category = "identity"
+    [[store.target.field]]
+    column = "phone"
+    purposes = ["account"]
+    category = "contact"
+
+  [[store.target]]
+  name = "orders"
+  match = { email = "email", user_id = "user_id" }
+  time_column = "created_at"
+    [[store.target.field]]
+    column = "email"
+    purposes = ["order_fulfilment", "tax_records"]
+    category = "contact"
+    [[store.target.field]]
+    column = "name"
+    purposes = ["order_fulfilment", "tax_records"]
+    category = "identity"
+    [[store.target.field]]
+    column = "shipping_address"
+    purposes = ["order_fulfilment"]
+    category = "location"
+    [[store.target.field]]
+    column = "amount"
+    purposes = ["tax_records"]
+    category = "financial"
+
+  [[store.target]]
+  name = "marketing_prefs"
+  match = { email = "email" }
+  time_column = "created_at"
+  row_policy = "delete"
+    [[store.target.field]]
+    column = "email"
+    purposes = ["marketing_email"]
+    category = "contact"
+    [[store.target.field]]
+    column = "segment"
+    purposes = ["marketing_email"]
+    category = "preference"
+
+[[store]]
+id = "analytics"
+kind = "jsonl"
+location = "data/analytics.jsonl"
+owner = "growth team"
+
+  [[store.target]]
+  name = "events"
+  match = { user_id = "user_id" }
+  time_column = "ts"
+  row_policy = "delete"
+    [[store.target.field]]
+    column = "user_id"
+    purposes = ["product_analytics"]
+    category = "identifier"
+    [[store.target.field]]
+    column = "device_id"
+    purposes = ["product_analytics"]
+    category = "identifier"
+    [[store.target.field]]
+    column = "page"
+    purposes = ["product_analytics"]
+    category = "behaviour"
+
+[[store]]
+id = "mail_export"
+kind = "csv"
+location = "data/marketing_export.csv"
+owner = "marketing team"
+
+  [[store.target]]
+  name = "audience"
+  match = { email = "email" }
+  time_column = "added_at"
+  row_policy = "delete"
+    [[store.target.field]]
+    column = "email"
+    purposes = ["marketing_email"]
+    category = "contact"
+    [[store.target.field]]
+    column = "name"
+    purposes = ["marketing_email"]
+    category = "identity"
+
+[[store]]
+id = "mailer_saas"
+kind = "processor"
+owner = "marketing team"
+processors = ["MailerSaaS Pvt Ltd (fictional)"]
+
+  [[store.target]]
+  name = "audience"
+    [[store.target.field]]
+    column = "email"
+    purposes = ["marketing_email"]
+    category = "contact"
